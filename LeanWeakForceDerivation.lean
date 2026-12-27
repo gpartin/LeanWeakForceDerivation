@@ -10,3 +10,4 @@ import LeanWeakForceDerivation.OccupiedMixedTangent
 import LeanWeakForceDerivation.OccupiedOrbitTangent
 import LeanWeakForceDerivation.OccupiedCoupledBlock
 import LeanWeakForceDerivation.OccupiedSpatialTangent
+import LeanWeakForceDerivation.FullSpatialTangent

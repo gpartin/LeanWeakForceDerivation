@@ -92,3 +92,11 @@ import LeanWeakForceDerivation
 #print axioms LeanWeakForce.occupied_two_chi_wave_is_polarized
 #print axioms LeanWeakForce.occupied_two_chi_wave_matter_density
 #print axioms LeanWeakForce.second_dirac_mode_outside_occupied_wave_polarization
+#print axioms LeanWeakForce.full_channels_line_exact
+#print axioms LeanWeakForce.full_vectorStencil_line_exact
+#print axioms LeanWeakForce.full_local_matter_force_hasDerivAt
+#print axioms LeanWeakForce.full_local_regulator_force_hasDerivAt
+#print axioms LeanWeakForce.transportResponse_full_hasDerivAt
+#print axioms LeanWeakForce.full_vectorForce_hasDerivAt
+#print axioms LeanWeakForce.full_native_step_hasDerivAt
+#print axioms LeanWeakForce.occupied_wave_full_native_step_hasDerivAt

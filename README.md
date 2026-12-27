@@ -18,6 +18,8 @@ The project also imports the registered LeanDiracDerivation pin. `ChiralInversio
 
 `OccupiedSpatialTangent.lean` adds an exact *spatially varying* freely evolving C19 reference with Ψ density one at every site and layer. Lean identifies it with the pinned three-amplitude polarization, so the pinned `polarized_native_step_derivative` supplies its complete coupled spatial first variation **within that invariant polarization**. Lean also checks that the registered second free Dirac mode lies outside this restricted polarization. This exposes the next necessary extension: the full C³ Ψ–χ tangent and a derived four-component readout. No chiral asymmetry has been inferred.
 
+`FullSpatialTangent.lean` now derives that missing **full C³ one-step tangent** directly from the unchanged native force and synchronous update. It includes every Ψ and χ component, the onsite density and restoring-well derivatives, the C19 wedge and χ spring stencil, and the reciprocal variation of the field multiplying that stencil. Lean applies the result to each layer of the exact occupied wave. The registered unchanged Ψ-only free Dirac sector still fails the separate live occupied-orbit test; whether a χ-dressed four-component sector closes on the spatial wave is the next open mathematical question.
+
 The next required gate is a native-to-Dirac readout of matched left/right disturbances on one freely evolving, occupied background. A claim of weak-force emergence would additionally require a charged-current interaction, particle/flavor assignments, conservation laws, and a measured low-energy coupling. None is established here. See `PLAN.md`.
 
 Build with `lake build`. The root module is `LeanWeakForceDerivation`.
