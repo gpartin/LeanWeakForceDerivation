@@ -32,9 +32,13 @@ The source README and plan explicitly preserve this boundary. The project is **n
 
 The exact mixed Ψ-to-χ action derivative is now proved at arbitrary finite occupied states. The registered free Dirac first zero mode produces `2 * card(Site) * p * r` of χ-source response on a uniform occupied state, so the free Ψ-only embedding is not χ-closed there. This does not test a dressed mode or identify physical chirality.
 
+The result also survives a freely evolving occupied control: Ψ density is one at every site/layer, χ changes phase, and the exact registered Dirac zero mode produces a next-layer χ tangent of `-2/19` with the true previous orbit layer fixed. The reciprocal radial force subblock is derived directly from the same action. This proves nonclosure of the unchanged free Ψ-only embedding on this history, not nonexistence of a coupled four-component sector.
+
 **Expected symptoms:** The same occupied native history should supply a derived chiral readout, a nonzero and reproducible left/right interaction difference, and an action-consistent low-energy charged-current law.
 
 **Root cause:** The pure site pullback does not include the internal cubical/phase-space transformation needed for the derived Dirac parity. The registered free readout uses two identical tangent channels at Ψ = 0, while the occupied onsite quartic separates radial and orthogonal Ψ responses. The mathematical bridge to interacting left/right Dirac states has not been derived. The parity-symmetric action also cannot distinguish a state from its exact inverted partner at the total-energy level; a dynamical state-selection mechanism would need separate proof.
+
+The new live-orbit control identifies another exact source of failed transfer: the occupied Ψ–χ mixed action Hessian drives χ at first order when the registered free mode perturbs Ψ. A Ψ-only tangent readout omits that native coordinate. This is the root cause for this specific readout failure, not a no-go for an action-derived χ-dressed sector.
 
 **Corrective action:** Derive the full occupied tangent and its four-component readout from the unchanged action, retaining the matter-dependent Hessian and live χ response. Prove its inversion/chiral map on one freely evolving occupied history before comparing the resulting left/right responses. If no asymmetry appears, test whether a parity-breaking background is selected by the native dynamics; do not insert a chiral coupling or selector.
 

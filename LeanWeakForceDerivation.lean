@@ -7,3 +7,5 @@ import LeanWeakForceDerivation.SymbolicResponse
 import LeanWeakForceDerivation.OccupiedPolarization
 import LeanWeakForceDerivation.OccupiedTangent
 import LeanWeakForceDerivation.OccupiedMixedTangent
+import LeanWeakForceDerivation.OccupiedOrbitTangent
+import LeanWeakForceDerivation.OccupiedCoupledBlock
