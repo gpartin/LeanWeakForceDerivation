@@ -5,3 +5,5 @@ import LeanWeakForceDerivation.ChiralInversion
 import LeanWeakForceDerivation.InternalInversion
 import LeanWeakForceDerivation.SymbolicResponse
 import LeanWeakForceDerivation.OccupiedPolarization
+import LeanWeakForceDerivation.OccupiedTangent
+import LeanWeakForceDerivation.OccupiedMixedTangent

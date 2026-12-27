@@ -32,6 +32,13 @@ import LeanWeakForceDerivation
 #check LeanWeakForce.occupied_c19_polarization_curvature_positive
 #check LeanWeakForce.uniform_matter_is_occupied
 #check LeanWeakForce.uniform_occupied_no_parity_odd_response
+#check LeanWeakForce.occupied_uniform_chi_mixed_tangent
+#check LeanWeakForce.matter_chi_first_variation_increment
+#check LeanWeakForce.matter_chi_mixed_tangent
+#check LeanWeakForce.dirac_embedding_chi_source
+#check LeanWeakForce.occupied_dirac_zero_mode_chi_leakage
+#check LeanWeakForce.occupied_dirac_zero_mode_chi_leakage_ne_zero
+#check LeanWeakForce.occupied_dirac_zero_mode_c19_chi_leakage_ne_zero
 #print axioms LeanWeakForce.periodic_action_invariant
 #print axioms LeanWeakForce.periodic_hamiltonian_invariant
 #print axioms LeanWeakForce.free_parity_exchanges_chirality
@@ -50,3 +57,10 @@ import LeanWeakForceDerivation
 #print axioms LeanWeakForce.occupied_c19_polarization_curvature
 #print axioms LeanWeakForce.occupied_c19_polarization_curvature_positive
 #print axioms LeanWeakForce.uniform_occupied_no_parity_odd_response
+#print axioms LeanWeakForce.occupied_uniform_chi_mixed_tangent
+#print axioms LeanWeakForce.matter_chi_first_variation_increment
+#print axioms LeanWeakForce.matter_chi_mixed_tangent
+#print axioms LeanWeakForce.dirac_embedding_chi_source
+#print axioms LeanWeakForce.occupied_dirac_zero_mode_chi_leakage
+#print axioms LeanWeakForce.occupied_dirac_zero_mode_chi_leakage_ne_zero
+#print axioms LeanWeakForce.occupied_dirac_zero_mode_c19_chi_leakage_ne_zero
