@@ -1,0 +1,44 @@
+name: Lean verification
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: lean-proof-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c
+        with:
+          auto-config: false
+          build: false
+          use-mathlib-cache: true
+      - name: Build and audit the pinned proof
+        shell: bash
+        run: |
+          lake build LeanWeakForceDerivation
+          lake env lean -DwarningAsError=true Audit.lean | tee /tmp/lean-proof-audit.txt
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          report = Path("/tmp/lean-proof-audit.txt").read_text()
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          sets = re.findall(r"depends on axioms: \[([^\]]*)\]", report)
+          if not sets and "does not depend on any axioms" not in report:
+              raise SystemExit("No axiom reports from the checked audit")
+          for group in sets:
+              unexpected = {x.strip() for x in group.split(",") if x.strip()} - allowed
+              if unexpected:
+                  raise SystemExit(f"Unexpected axioms: {sorted(unexpected)}")
+          PY
+      - name: Preserve exact tracked dependencies
+        run: git diff --exit-code -- lean-toolchain lakefile.toml lake-manifest.json
