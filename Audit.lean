@@ -28,6 +28,10 @@ import LeanWeakForceDerivation
 #check LeanWeakForce.matter_first_order_odd_eq_onsite_add_area
 #check LeanWeakForce.matter_first_order_odd_eq_background_mismatch
 #check LeanWeakForce.symmetric_background_no_matter_first_order_odd
+#check LeanWeakForce.occupied_c19_polarization_curvature
+#check LeanWeakForce.occupied_c19_polarization_curvature_positive
+#check LeanWeakForce.uniform_matter_is_occupied
+#check LeanWeakForce.uniform_occupied_no_parity_odd_response
 #print axioms LeanWeakForce.periodic_action_invariant
 #print axioms LeanWeakForce.periodic_hamiltonian_invariant
 #print axioms LeanWeakForce.free_parity_exchanges_chirality
@@ -43,3 +47,6 @@ import LeanWeakForceDerivation
 #print axioms LeanWeakForce.matter_only_complete_first_variation
 #print axioms LeanWeakForce.matter_first_order_odd_eq_onsite_add_area
 #print axioms LeanWeakForce.symmetric_background_no_matter_first_order_odd
+#print axioms LeanWeakForce.occupied_c19_polarization_curvature
+#print axioms LeanWeakForce.occupied_c19_polarization_curvature_positive
+#print axioms LeanWeakForce.uniform_occupied_no_parity_odd_response

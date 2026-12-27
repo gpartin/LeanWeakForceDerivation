@@ -10,6 +10,8 @@ The project also imports the registered LeanDiracDerivation pin. `ChiralInversio
 
 `SymbolicResponse.lean` gives the exact native response difference for arbitrary Ψ–χ states and mirror-paired disturbances, with no background fitted. It vanishes on inversion-symmetric states. For a matter-only perturbation the direct first-order response consists of a local density term and a neighbor-dependent wedge-area term; χ's spring has no direct first-order Ψ contribution. A varying background wedge is necessary for that neighbor channel. This is not yet a left/right weak-interaction measurement.
 
+`OccupiedPolarization.lean` checks the attempted transfer of the existing free Dirac readout into a positive-density state. The full C19 potential gives two equal-size transverse probes a centered-curvature difference of `2 * card(Site) * p² * e²` for nonzero occupied amplitude `p`; χ amplitude remains symbolic. The identical-channel free-vacuum tangent argument therefore cannot simply be reused on this occupied state. Its native mirror response is zero by spatial inversion. This scoped obstruction does not exclude a newly derived dressed chiral readout.
+
 The next required gate is a native-to-Dirac readout of matched left/right disturbances on one freely evolving, occupied background. A claim of weak-force emergence would additionally require a charged-current interaction, particle/flavor assignments, conservation laws, and a measured low-energy coupling. None is established here. See `PLAN.md`.
 
 Build with `lake build`. The root module is `LeanWeakForceDerivation`.

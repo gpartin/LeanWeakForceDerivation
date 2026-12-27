@@ -8,6 +8,7 @@
 - The imported registered free Dirac transport matrices give a Lean-checked chirality product. Its left and right projectors exchange under the registered spinor parity. The same theorem specializes to the registered action-derived phase-space readout.
 - The new free-sector theorem identifies the unique internal position/velocity transformation compatible with corner-degree grading and momentum reversal. The eight-corner Hamiltonian covariance, both flavor-copy chiral exchanges, involution, and rest-motion covariance are Lean-checked.
 - The exact finite and first-variation native response laws are Lean-checked for arbitrary Ψ–χ states. The mirror-paired difference vanishes on inversion-symmetric states and changes sign between inverted backgrounds. Matter-only first response has a local density term and a neighbor wedge-area term; χ's spring has no direct first-order Ψ term.
+- The occupied-response control is Lean-checked with symbolic Ψ and χ amplitudes. Equal-size transverse probes have a strictly different centered second response when the ambient Ψ amplitude is nonzero. The C19 area and spring bonds are part of the proof and vanish on the uniform preparation. The occupied uniform state still has zero mirror-paired native response.
 
 ## Critical interpretation boundary
 
@@ -17,6 +18,8 @@ The reconstructed phase-space parity is necessary and unique *relative to the re
 
 The response theorem compares native mirror-paired disturbances, not proven interacting left/right Dirac states. A density gradient can make the local bracket asymmetric without creating a chiral force. A varying wedge is necessary for the direct neighbor-dependent bracket but not sufficient for a weak current. No admitted nonzero chiral background or phase ratio has been derived.
 
+The new transverse curvature gap is an amplitude-direction split, not a chirality measurement. It prevents direct reuse of the identical-channel **zero-Ψ** free tangent theorem for the tested occupied state. It does not prove that every occupied chiral readout fails, that the state is stationary, or that left/right weak responses differ.
+
 The source README and plan explicitly preserve this boundary. The project is **not ready for a LeanPool claim of weak-force emergence**. The next mathematical gate is an exact native-to-chiral readout on one occupied, freely evolving state, followed by a nonzero native left/right response difference or a scoped obstruction.
 
 ## Weak-force gate RCA
@@ -25,13 +28,13 @@ The source README and plan explicitly preserve this boundary. The project is **n
 
 **Why it matters:** The weak force requires a chiral interaction between identified matter states. Inversion symmetry of the action alone does not establish that interaction.
 
-**Symptoms:** Lean proves equal full action and Hamiltonian for spatially inverted C19 configurations, derives the free internal parity map, and proves chiral exchange in both cubical copies. It now gives an exact symbolic parity-paired response law, with zero difference on symmetric backgrounds and an explicit local-plus-wedge first-order matter response. A zero-momentum readout witness disproves the identification of pure native site inversion with spinor parity for all free states. There is no proved nonzero interacting left/right difference, charged current, mediator or coupling value in this repository.
+**Symptoms:** Lean proves equal full action and Hamiltonian for spatially inverted C19 configurations, derives the free internal parity map, and proves chiral exchange in both cubical copies. It gives an exact symbolic parity-paired response law, with zero difference on symmetric backgrounds and an explicit local-plus-wedge first-order matter response. The occupied uniform control has a nonzero transverse curvature gap `2 * card(Site) * p² * e²` yet zero native mirror response. A zero-momentum readout witness disproves the identification of pure native site inversion with spinor parity for all free states. There is no proved nonzero interacting left/right difference, charged current, mediator or coupling value in this repository.
 
 **Expected symptoms:** The same occupied native history should supply a derived chiral readout, a nonzero and reproducible left/right interaction difference, and an action-consistent low-energy charged-current law.
 
-**Root cause:** The pure site pullback does not include the internal cubical/phase-space transformation needed for the derived Dirac parity. The mathematical bridge to interacting left/right Dirac states has not been derived. The parity-symmetric action also cannot distinguish a state from its exact inverted partner at the total-energy level; a dynamical state-selection mechanism would need separate proof.
+**Root cause:** The pure site pullback does not include the internal cubical/phase-space transformation needed for the derived Dirac parity. The registered free readout uses two identical tangent channels at Ψ = 0, while the occupied onsite quartic separates radial and orthogonal Ψ responses. The mathematical bridge to interacting left/right Dirac states has not been derived. The parity-symmetric action also cannot distinguish a state from its exact inverted partner at the total-energy level; a dynamical state-selection mechanism would need separate proof.
 
-**Corrective action:** Derive how the full native phase-space and its cubical orientation transform under spatial inversion, and test whether that action intertwines the registered Dirac parity on a freely evolving occupied background. Then compare matched inversion partners under the unchanged update. If no asymmetry appears, test whether a parity-breaking background is selected by the native dynamics; do not insert a chiral coupling or selector.
+**Corrective action:** Derive the full occupied tangent and its four-component readout from the unchanged action, retaining the matter-dependent Hessian and live χ response. Prove its inversion/chiral map on one freely evolving occupied history before comparing the resulting left/right responses. If no asymmetry appears, test whether a parity-breaking background is selected by the native dynamics; do not insert a chiral coupling or selector.
 
 ## Discovery limitation
 
