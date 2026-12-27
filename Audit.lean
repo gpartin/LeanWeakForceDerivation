@@ -1,0 +1,6 @@
+import LeanWeakForceDerivation
+
+#check LeanWeakForce.periodic_action_invariant
+#check LeanWeakForce.periodic_hamiltonian_invariant
+#print axioms LeanWeakForce.periodic_action_invariant
+#print axioms LeanWeakForce.periodic_hamiltonian_invariant
