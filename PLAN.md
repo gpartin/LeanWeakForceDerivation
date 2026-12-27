@@ -2,7 +2,7 @@
 
 ## Authority and discovery
 
-- Start at C19Core `57b1b5123c87c1682579c48e507bd1827476f6d5`, the C19Workspace main pin at `0100467e0baf7803d51f1580ba4047b175bd5423`.
+- Start at C19Core `c4cc12f3c6b4e99cc7c6a2ce7bc9d0134d7729b7`, the current C19Workspace main pin at `0fc5277064d36e3cd1cf8a86307265a5ca8738f9`. The action, geometry and field files are unchanged from the initially tested `57b1b5123c87c1682579c48e507bd1827476f6d5`; the newer core adds a stencil extension and consumer workflow.
 - The action has two complex three-component fields, a sixth-power radial well, onsite density coupling, wedge-area coupling, and a directed C19 chi spring. The current normalized kinetic weight is 1. This plan does not change the action.
 - Related registered source pins: LeanDiracDerivation `9b54f451301d18e31cd03aba5b3ec68f23e60e01` (free Dirac readout), LeanGaugeDerivation `8a20b61e61a1eb09c62a3105b2cf00675aa9a2b3` (phase/gauge readouts), LeanHiggsDerivation `6149c3c4662e821b7209c5e6116a3234e3a483c1` (scalar sector). They are leads, not imported weak-interaction proofs.
 - `c19.py before C19Core` was attempted. Its inventory gate stopped on several unregistered neighboring checkouts, so proof discovery is incomplete. Direct source review found `C19Core.Action.substrateC19Potential`, `substrateC19Lagrangian`, `substrateC19Hamiltonian`, and the C19 geometry reversal map. These are imported or generalized below.

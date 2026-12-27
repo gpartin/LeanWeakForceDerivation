@@ -2,7 +2,7 @@
 
 ## Verified
 
-- Source pin is the C19Workspace main C19Core revision `57b1b5123c87c1682579c48e507bd1827476f6d5`.
+- Source pin is the C19Workspace main C19Core revision `c4cc12f3c6b4e99cc7c6a2ce7bc9d0134d7729b7`.
 - The Lean proof includes onsite energy, wedge-area energy, χ spring, and both kinetic fields. It uses the real periodic C19 inversion map, including the reversal of all eighteen directed face and edge bonds. The exact full action and Hamiltonian are invariant under it.
 - No native equation, coupling, or parameter was modified. No `sorry` is admitted in the project proofs.
 
