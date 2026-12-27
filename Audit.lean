@@ -2,5 +2,15 @@ import LeanWeakForceDerivation
 
 #check LeanWeakForce.periodic_action_invariant
 #check LeanWeakForce.periodic_hamiltonian_invariant
+#check LeanWeakForce.cubical_chirality_components
+#check LeanWeakForce.cubical_chirality_anticommutes_beta
+#check LeanWeakForce.free_parity_exchanges_chirality
+#check LeanWeakForce.native_free_readout_parity_exchanges_chirality
+#check LeanWeakForce.native_site_inversion_fixes_uniform_state
+#check LeanWeakForce.native_site_inversion_fixes_uniform_velocity
+#check LeanWeakForce.zero_momentum_readout_parity_not_identity
 #print axioms LeanWeakForce.periodic_action_invariant
 #print axioms LeanWeakForce.periodic_hamiltonian_invariant
+#print axioms LeanWeakForce.free_parity_exchanges_chirality
+#print axioms LeanWeakForce.native_free_readout_parity_exchanges_chirality
+#print axioms LeanWeakForce.zero_momentum_readout_parity_not_identity

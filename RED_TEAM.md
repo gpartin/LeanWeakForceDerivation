@@ -5,10 +5,11 @@
 - Source pin is the C19Workspace main C19Core revision `c4cc12f3c6b4e99cc7c6a2ce7bc9d0134d7729b7`.
 - The Lean proof includes onsite energy, wedge-area energy, χ spring, and both kinetic fields. It uses the real periodic C19 inversion map, including the reversal of all eighteen directed face and edge bonds. The exact full action and Hamiltonian are invariant under it.
 - No native equation, coupling, or parameter was modified. No `sorry` is admitted in the project proofs.
+- The imported registered free Dirac transport matrices give a Lean-checked chirality product. Its left and right projectors exchange under the registered spinor parity. The same theorem specializes to the registered action-derived phase-space readout.
 
 ## Critical interpretation boundary
 
-Action inversion covariance is **not** a derivation of a weak interaction, parity violation, a left-handed current, SU(2), W/Z mediators, neutrinos, or a weak coupling constant. An asymmetric field state could still break inversion. Spatial inversion of native sites has not yet been identified with the left/right Dirac readout. The repo name describes the research target, not a passed force gate.
+Action inversion covariance is **not** a derivation of a weak interaction, parity violation, a left-handed current, SU(2), W/Z mediators, neutrinos, or a weak coupling constant. An asymmetric field state could still break inversion. The new zero-momentum witness proves that pure native site inversion cannot equal derived spinor parity on every lossless free readout state: uniform native fields and velocities are fixed, while derived spinor parity is nontrivial on some zero-momentum readouts. The repo name describes the research target, not a passed force gate.
 
 The source README and plan explicitly preserve this boundary. The project is **not ready for a LeanPool claim of weak-force emergence**. The next mathematical gate is an exact native-to-chiral readout on one occupied, freely evolving state, followed by a nonzero native left/right response difference or a scoped obstruction.
 
@@ -18,13 +19,13 @@ The source README and plan explicitly preserve this boundary. The project is **n
 
 **Why it matters:** The weak force requires a chiral interaction between identified matter states. Inversion symmetry of the action alone does not establish that interaction.
 
-**Symptoms:** Lean proves equal full action and Hamiltonian for spatially inverted C19 configurations. There is no proved left/right Dirac response difference, charged current, mediator or coupling value in this repository.
+**Symptoms:** Lean proves equal full action and Hamiltonian for spatially inverted C19 configurations and derived spinor parity swapping free chiral projections. A zero-momentum readout witness disproves the identification of pure native site inversion with spinor parity for all free states. There is no proved left/right interaction difference, charged current, mediator or coupling value in this repository.
 
 **Expected symptoms:** The same occupied native history should supply a derived chiral readout, a nonzero and reproducible left/right interaction difference, and an action-consistent low-energy charged-current law.
 
-**Root cause:** The mathematical bridge from native Ψ–χ perturbations to interacting left/right Dirac states has not been derived. The parity-symmetric action also cannot distinguish a state from its exact inverted partner at the total-energy level; a dynamical state-selection mechanism would need separate proof.
+**Root cause:** The pure site pullback does not include the internal cubical/phase-space transformation needed for the derived Dirac parity. The mathematical bridge to interacting left/right Dirac states has not been derived. The parity-symmetric action also cannot distinguish a state from its exact inverted partner at the total-energy level; a dynamical state-selection mechanism would need separate proof.
 
-**Corrective action:** Derive the interacting chiral readout on a single freely evolving occupied background, then compare matched inversion partners under the unchanged update. If no asymmetry appears, test whether a parity-breaking background is selected by the native dynamics; do not insert a chiral coupling or selector.
+**Corrective action:** Derive how the full native phase-space and its cubical orientation transform under spatial inversion, and test whether that action intertwines the registered Dirac parity on a freely evolving occupied background. Then compare matched inversion partners under the unchanged update. If no asymmetry appears, test whether a parity-breaking background is selected by the native dynamics; do not insert a chiral coupling or selector.
 
 ## Discovery limitation
 
