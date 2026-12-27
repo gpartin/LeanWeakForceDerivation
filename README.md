@@ -8,6 +8,8 @@ The project also imports the registered LeanDiracDerivation pin. `ChiralInversio
 
 `InternalInversion.lean` identifies the exact free-sector internal transformation required to bridge that gap: the cube's even/odd corner grading reverses oriented incidence, and its lossless position/velocity readout has a unique compatible parity map. Lean proves its explicit motion formula and free rest-evolution covariance. This map is a **necessary derived readout transformation**, not a claim that the native Ψ–χ update selects it on an occupied background.
 
+`SymbolicResponse.lean` gives the exact native response difference for arbitrary Ψ–χ states and mirror-paired disturbances, with no background fitted. It vanishes on inversion-symmetric states. For a matter-only perturbation the direct first-order response consists of a local density term and a neighbor-dependent wedge-area term; χ's spring has no direct first-order Ψ contribution. A varying background wedge is necessary for that neighbor channel. This is not yet a left/right weak-interaction measurement.
+
 The next required gate is a native-to-Dirac readout of matched left/right disturbances on one freely evolving, occupied background. A claim of weak-force emergence would additionally require a charged-current interaction, particle/flavor assignments, conservation laws, and a measured low-energy coupling. None is established here. See `PLAN.md`.
 
 Build with `lake build`. The root module is `LeanWeakForceDerivation`.

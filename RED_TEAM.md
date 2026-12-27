@@ -7,12 +7,15 @@
 - No native equation, coupling, or parameter was modified. No `sorry` is admitted in the project proofs.
 - The imported registered free Dirac transport matrices give a Lean-checked chirality product. Its left and right projectors exchange under the registered spinor parity. The same theorem specializes to the registered action-derived phase-space readout.
 - The new free-sector theorem identifies the unique internal position/velocity transformation compatible with corner-degree grading and momentum reversal. The eight-corner Hamiltonian covariance, both flavor-copy chiral exchanges, involution, and rest-motion covariance are Lean-checked.
+- The exact finite and first-variation native response laws are Lean-checked for arbitrary Ψ–χ states. The mirror-paired difference vanishes on inversion-symmetric states and changes sign between inverted backgrounds. Matter-only first response has a local density term and a neighbor wedge-area term; χ's spring has no direct first-order Ψ term.
 
 ## Critical interpretation boundary
 
 Action inversion covariance is **not** a derivation of a weak interaction, parity violation, a left-handed current, SU(2), W/Z mediators, neutrinos, or a weak coupling constant. An asymmetric field state could still break inversion. The new zero-momentum witness proves that pure native site inversion cannot equal derived spinor parity on every lossless free readout state: uniform native fields and velocities are fixed, while derived spinor parity is nontrivial on some zero-momentum readouts. The repo name describes the research target, not a passed force gate.
 
 The reconstructed phase-space parity is necessary and unique *relative to the registered lossless free readout*. It is not independently derived as a symmetry action on the full occupied Ψ–χ history, and no free-sector intertwining theorem can be substituted for a live weak-current result.
+
+The response theorem compares native mirror-paired disturbances, not proven interacting left/right Dirac states. A density gradient can make the local bracket asymmetric without creating a chiral force. A varying wedge is necessary for the direct neighbor-dependent bracket but not sufficient for a weak current. No admitted nonzero chiral background or phase ratio has been derived.
 
 The source README and plan explicitly preserve this boundary. The project is **not ready for a LeanPool claim of weak-force emergence**. The next mathematical gate is an exact native-to-chiral readout on one occupied, freely evolving state, followed by a nonzero native left/right response difference or a scoped obstruction.
 
@@ -22,7 +25,7 @@ The source README and plan explicitly preserve this boundary. The project is **n
 
 **Why it matters:** The weak force requires a chiral interaction between identified matter states. Inversion symmetry of the action alone does not establish that interaction.
 
-**Symptoms:** Lean proves equal full action and Hamiltonian for spatially inverted C19 configurations, derives the free internal parity map, and proves chiral exchange in both cubical copies. A zero-momentum readout witness disproves the identification of pure native site inversion with spinor parity for all free states. There is no proved left/right interaction difference, charged current, mediator or coupling value in this repository.
+**Symptoms:** Lean proves equal full action and Hamiltonian for spatially inverted C19 configurations, derives the free internal parity map, and proves chiral exchange in both cubical copies. It now gives an exact symbolic parity-paired response law, with zero difference on symmetric backgrounds and an explicit local-plus-wedge first-order matter response. A zero-momentum readout witness disproves the identification of pure native site inversion with spinor parity for all free states. There is no proved nonzero interacting left/right difference, charged current, mediator or coupling value in this repository.
 
 **Expected symptoms:** The same occupied native history should supply a derived chiral readout, a nonzero and reproducible left/right interaction difference, and an action-consistent low-energy charged-current law.
 
