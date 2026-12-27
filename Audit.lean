@@ -88,3 +88,7 @@ import LeanWeakForceDerivation
 #print axioms LeanWeakForce.uniform_matter_force_chi_increment
 #print axioms LeanWeakForce.uniform_chi_force_matter_increment
 #print axioms LeanWeakForce.uniform_chi_force_chi_increment
+#print axioms LeanWeakForce.occupied_two_chi_wave_exists
+#print axioms LeanWeakForce.occupied_two_chi_wave_is_polarized
+#print axioms LeanWeakForce.occupied_two_chi_wave_matter_density
+#print axioms LeanWeakForce.second_dirac_mode_outside_occupied_wave_polarization

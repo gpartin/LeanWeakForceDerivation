@@ -16,6 +16,8 @@ The project also imports the registered LeanDiracDerivation pin. `ChiralInversio
 
 `OccupiedOrbitTangent.lean` strengthens that control to an exact freely evolving occupied periodic history: Ψ has density one everywhere, χ turns, and the same registered free Dirac zero-mode direction produces a nonzero next-layer χ response. The exact first derivative is `-2/19` at each site, so the old Ψ-only readout is not closed on this history. `OccupiedCoupledBlock.lean` derives the reciprocal real radial force subblock and its exact higher-order remainders. The history is an analytic occupied control; it does not identify CMB radiation, a dressed electron, or a weak interaction.
 
+`OccupiedSpatialTangent.lean` adds an exact *spatially varying* freely evolving C19 reference with Ψ density one at every site and layer. Lean identifies it with the pinned three-amplitude polarization, so the pinned `polarized_native_step_derivative` supplies its complete coupled spatial first variation **within that invariant polarization**. Lean also checks that the registered second free Dirac mode lies outside this restricted polarization. This exposes the next necessary extension: the full C³ Ψ–χ tangent and a derived four-component readout. No chiral asymmetry has been inferred.
+
 The next required gate is a native-to-Dirac readout of matched left/right disturbances on one freely evolving, occupied background. A claim of weak-force emergence would additionally require a charged-current interaction, particle/flavor assignments, conservation laws, and a measured low-energy coupling. None is established here. See `PLAN.md`.
 
 Build with `lake build`. The root module is `LeanWeakForceDerivation`.
