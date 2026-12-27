@@ -6,6 +6,8 @@ The project imports [C19Core](https://github.com/gpartin/C19Core) at the exact r
 
 The project also imports the registered LeanDiracDerivation pin. `ChiralInversion.lean` derives chirality from its three cubical transport matrices and proves that its free-spinor parity exchanges left and right. The same proof shows why **native site inversion alone is insufficient**: it fixes a uniform field and velocity, while the lossless zero-momentum Dirac readout contains parity-changing states. The missing full phase-space and internal-orientation bridge remains open.
 
+`InternalInversion.lean` identifies the exact free-sector internal transformation required to bridge that gap: the cube's even/odd corner grading reverses oriented incidence, and its lossless position/velocity readout has a unique compatible parity map. Lean proves its explicit motion formula and free rest-evolution covariance. This map is a **necessary derived readout transformation**, not a claim that the native Ψ–χ update selects it on an occupied background.
+
 The next required gate is a native-to-Dirac readout of matched left/right disturbances on one freely evolving, occupied background. A claim of weak-force emergence would additionally require a charged-current interaction, particle/flavor assignments, conservation laws, and a measured low-energy coupling. None is established here. See `PLAN.md`.
 
 Build with `lake build`. The root module is `LeanWeakForceDerivation`.

@@ -6,10 +6,13 @@
 - The Lean proof includes onsite energy, wedge-area energy, χ spring, and both kinetic fields. It uses the real periodic C19 inversion map, including the reversal of all eighteen directed face and edge bonds. The exact full action and Hamiltonian are invariant under it.
 - No native equation, coupling, or parameter was modified. No `sorry` is admitted in the project proofs.
 - The imported registered free Dirac transport matrices give a Lean-checked chirality product. Its left and right projectors exchange under the registered spinor parity. The same theorem specializes to the registered action-derived phase-space readout.
+- The new free-sector theorem identifies the unique internal position/velocity transformation compatible with corner-degree grading and momentum reversal. The eight-corner Hamiltonian covariance, both flavor-copy chiral exchanges, involution, and rest-motion covariance are Lean-checked.
 
 ## Critical interpretation boundary
 
 Action inversion covariance is **not** a derivation of a weak interaction, parity violation, a left-handed current, SU(2), W/Z mediators, neutrinos, or a weak coupling constant. An asymmetric field state could still break inversion. The new zero-momentum witness proves that pure native site inversion cannot equal derived spinor parity on every lossless free readout state: uniform native fields and velocities are fixed, while derived spinor parity is nontrivial on some zero-momentum readouts. The repo name describes the research target, not a passed force gate.
+
+The reconstructed phase-space parity is necessary and unique *relative to the registered lossless free readout*. It is not independently derived as a symmetry action on the full occupied Ψ–χ history, and no free-sector intertwining theorem can be substituted for a live weak-current result.
 
 The source README and plan explicitly preserve this boundary. The project is **not ready for a LeanPool claim of weak-force emergence**. The next mathematical gate is an exact native-to-chiral readout on one occupied, freely evolving state, followed by a nonzero native left/right response difference or a scoped obstruction.
 
@@ -19,7 +22,7 @@ The source README and plan explicitly preserve this boundary. The project is **n
 
 **Why it matters:** The weak force requires a chiral interaction between identified matter states. Inversion symmetry of the action alone does not establish that interaction.
 
-**Symptoms:** Lean proves equal full action and Hamiltonian for spatially inverted C19 configurations and derived spinor parity swapping free chiral projections. A zero-momentum readout witness disproves the identification of pure native site inversion with spinor parity for all free states. There is no proved left/right interaction difference, charged current, mediator or coupling value in this repository.
+**Symptoms:** Lean proves equal full action and Hamiltonian for spatially inverted C19 configurations, derives the free internal parity map, and proves chiral exchange in both cubical copies. A zero-momentum readout witness disproves the identification of pure native site inversion with spinor parity for all free states. There is no proved left/right interaction difference, charged current, mediator or coupling value in this repository.
 
 **Expected symptoms:** The same occupied native history should supply a derived chiral readout, a nonzero and reproducible left/right interaction difference, and an action-consistent low-energy charged-current law.
 
