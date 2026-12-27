@@ -100,3 +100,10 @@ import LeanWeakForceDerivation
 #print axioms LeanWeakForce.full_vectorForce_hasDerivAt
 #print axioms LeanWeakForce.full_native_step_hasDerivAt
 #print axioms LeanWeakForce.occupied_wave_full_native_step_hasDerivAt
+#print axioms LeanWeakForce.rest_probes_chiral
+#print axioms LeanWeakForce.rest_chiral_native_inputs
+#print axioms LeanWeakForce.rest_right_native_velocity_nonzero
+#print axioms LeanWeakForce.right_rest_position_force_zero_on_occupied_wave
+#print axioms LeanWeakForce.rest_position_force_difference_on_occupied_wave
+#print axioms LeanWeakForce.occupied_wave_inversion_response_is_background_mismatch
+#print axioms LeanWeakForce.right_rest_velocity_advances_on_occupied_wave

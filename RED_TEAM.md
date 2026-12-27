@@ -50,6 +50,20 @@ The first corrective action now passes: `full_native_step_hasDerivAt` and `occup
 
 **Corrective action:** Derive the full occupied tangent and its four-component readout from the unchanged action, retaining the matter-dependent Hessian and live χ response. Prove its inversion/chiral map on one freely evolving occupied history before comparing the resulting left/right responses. If no asymmetry appears, test whether a parity-breaking background is selected by the native dynamics; do not insert a chiral coupling or selector.
 
+## Occupied left/right snapshot RCA
+
+**Issue:** The direct rest-probe left-minus-right position-force comparison does not establish a weak chiral response.
+
+**Why it matters:** A force difference is meaningful only when the two physical probes are represented and followed with the same complete native position/velocity readout.
+
+**Symptoms:** `OccupiedChiralDiagnostic.lean` maps the pure left rest spinor to a native position disturbance with zero velocity, and its right partner to zero position with nonzero velocity. The right instantaneous position-force derivative is therefore zero on the exact occupied wave, and the literal subtraction equals the left position derivative. The full native centered step advances that right velocity by `−h i`, confirming the omitted coordinate matters. Native inversion-odd response on this wave also equals a background-inversion difference.
+
+**Expected symptoms:** An action-derived occupied chiral phase-space readout would provide two admissible matched probe histories and a reproducible left/right interaction difference after both position and velocity are included.
+
+**Root cause:** The imported lossless Dirac map is a free-sector phase-space readout. Treating its position component alone as the full interacting chiral state discards the right probe's velocity and confounds kinematics with coupling. Native site inversion additionally changes the traveling background.
+
+**Corrective action:** Solve the invariant, χ-dressed occupied tangent sector and derive its four-component phase-space readout. Compare matched left/right histories on the same exact background, including their velocity and reciprocal χ response; compare the inverted background as a control. The weak-force gate remains open.
+
 ## Discovery limitation
 
 The C19Workspace `before` inventory currently stops on several unrelated unregistered local checkouts. That is a discovery coverage issue; this review cannot claim there is no prior weak result elsewhere. The exact pinned C19Core action and nearby registered Dirac/Gauge/Higgs projects were inspected directly.
