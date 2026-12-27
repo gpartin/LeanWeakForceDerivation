@@ -13,3 +13,5 @@ The next required gate is a native-to-Dirac readout of matched left/right distur
 Build with `lake build`. The root module is `LeanWeakForceDerivation`.
 
 Source: MIT. C19Core and LeanDiracDerivation are pinned dependencies and retain their own copyright notices.
+
+[Support independent mathematical research](https://emergentphysicslab.com/sponsor)
