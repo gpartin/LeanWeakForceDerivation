@@ -12,6 +12,20 @@ Action inversion covariance is **not** a derivation of a weak interaction, parit
 
 The source README and plan explicitly preserve this boundary. The project is **not ready for a LeanPool claim of weak-force emergence**. The next mathematical gate is an exact native-to-chiral readout on one occupied, freely evolving state, followed by a nonzero native left/right response difference or a scoped obstruction.
 
+## Weak-force gate RCA
+
+**Issue:** Emergence of the weak interaction remains inconclusive after the native parity control.
+
+**Why it matters:** The weak force requires a chiral interaction between identified matter states. Inversion symmetry of the action alone does not establish that interaction.
+
+**Symptoms:** Lean proves equal full action and Hamiltonian for spatially inverted C19 configurations. There is no proved left/right Dirac response difference, charged current, mediator or coupling value in this repository.
+
+**Expected symptoms:** The same occupied native history should supply a derived chiral readout, a nonzero and reproducible left/right interaction difference, and an action-consistent low-energy charged-current law.
+
+**Root cause:** The mathematical bridge from native Ψ–χ perturbations to interacting left/right Dirac states has not been derived. The parity-symmetric action also cannot distinguish a state from its exact inverted partner at the total-energy level; a dynamical state-selection mechanism would need separate proof.
+
+**Corrective action:** Derive the interacting chiral readout on a single freely evolving occupied background, then compare matched inversion partners under the unchanged update. If no asymmetry appears, test whether a parity-breaking background is selected by the native dynamics; do not insert a chiral coupling or selector.
+
 ## Discovery limitation
 
 The C19Workspace `before` inventory currently stops on several unrelated unregistered local checkouts. That is a discovery coverage issue; this review cannot claim there is no prior weak result elsewhere. The exact pinned C19Core action and nearby registered Dirac/Gauge/Higgs projects were inspected directly.
