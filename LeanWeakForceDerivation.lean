@@ -12,3 +12,4 @@ import LeanWeakForceDerivation.OccupiedCoupledBlock
 import LeanWeakForceDerivation.OccupiedSpatialTangent
 import LeanWeakForceDerivation.FullSpatialTangent
 import LeanWeakForceDerivation.OccupiedChiralDiagnostic
+import LeanWeakForceDerivation.OccupiedChannelBlocks

@@ -66,4 +66,18 @@ The first corrective action now passes: `full_native_step_hasDerivAt` and `occup
 
 ## Discovery limitation
 
+## Occupied channel closure RCA
+
+**Issue:** A common occupied four-component Dirac readout has not yet been derived.
+
+**Why it matters:** Physical left/right probes must be modes of one invariant native Ψ–χ tangent with a common readout; an independently traveling component alone does not establish chirality or a weak current.
+
+**Symptoms:** `OccupiedChannelBlocks.lean` proves the exact two-Ψ/one-χ nonlinear force and synchronous-update sector on the freely running occupied spatial wave. The previously empty Ψ component has zero first-order χ source and zero first-order force in the other Ψ components for arbitrary spatial profiles. The same exact force equations retain reciprocal coupling between the occupied Ψ component and χ. No equal-dispersion invariant graph or four-component chiral map has been proved.
+
+**Expected symptoms:** A derived dressing of the occupied Ψ/χ block would remain invariant under the complete tangent update and, together with the independent second Ψ channel, carry a single four-component Dirac operator and parity/chirality readout.
+
+**Root cause:** The action selects a closed three-field plane, but not a canonical four-component subspace within its coupled occupied Ψ/χ block. The free-vacuum phase-space map does not supply the missing live χ dressing.
+
+**Corrective action:** Use the exact planar force formulas and both committed occupied-wave layers to derive the coupled tangent block, solve its invariant-mode condition without fitting, then test its dispersion and parity map against the closed second Ψ channel. Weak-force promotion remains open.
+
 The C19Workspace `before` inventory currently stops on several unrelated unregistered local checkouts. That is a discovery coverage issue; this review cannot claim there is no prior weak result elsewhere. The exact pinned C19Core action and nearby registered Dirac/Gauge/Higgs projects were inspected directly.

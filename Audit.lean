@@ -107,3 +107,11 @@ import LeanWeakForceDerivation
 #print axioms LeanWeakForce.rest_position_force_difference_on_occupied_wave
 #print axioms LeanWeakForce.occupied_wave_inversion_response_is_background_mismatch
 #print axioms LeanWeakForce.right_rest_velocity_advances_on_occupied_wave
+#print axioms LeanWeakForce.planar_stencil
+#print axioms LeanWeakForce.planar_force_shape
+#print axioms LeanWeakForce.planar_native_step_shape
+#print axioms LeanWeakForce.planar_force_exact
+#print axioms LeanWeakForce.occupied_wave_in_planar_sector
+#print axioms LeanWeakForce.transverse_force_chi_zero
+#print axioms LeanWeakForce.transverse_force_invariant
+#print axioms LeanWeakForce.occupied_wave_transverse_force_invariant
