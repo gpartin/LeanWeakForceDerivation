@@ -24,3 +24,4 @@ import LeanWeakForceDerivation.CheckerboardSpectrum
 import LeanWeakForceDerivation.OccupiedCheckerboardBlocks
 import LeanWeakForceDerivation.OccupiedTiltedMixing
 import LeanWeakForceDerivation.OccupiedSpinBridge
+import LeanWeakForceDerivation.OccupiedChiFrame
