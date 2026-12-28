@@ -1,6 +1,6 @@
 # LeanWeakForceDerivation
 
-Lean 4 research toward testing whether the weak interaction can arise from the unchanged C19Core action. The current formal results are a **spatial symmetry control and a derived free-spinor chirality identity**, not a weak-force derivation.
+Lean 4 research toward testing whether the weak interaction can arise from the unchanged C19Core action. C19Core alone defines the native Ψ–χ action, force, C19 geometry, and update. LeanDirac is imported only for a downstream free-electron readout and its scoped comparison theorems. The current formal results are a **spatial symmetry control and a derived free-spinor chirality identity**, not a weak-force derivation.
 
 The project imports [C19Core](https://github.com/gpartin/C19Core) at the exact revision recorded in `lakefile.toml`. `LeanWeakForceDerivation.NativeParity` proves that any site-and-directed-bond automorphism preserving incidence and weights leaves the full native potential, kinetic energy, Lagrangian, and Hamiltonian unchanged. It includes the chi spring and wedge-area coupling. Thus a parity-symmetric configuration of this action cannot acquire a parity-odd **energy difference solely from relabeling the lattice**. This does not rule out a dynamically selected asymmetric state or establish parity properties of a derived chiral readout.
 
