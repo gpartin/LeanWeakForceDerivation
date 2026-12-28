@@ -1,5 +1,7 @@
 ## Required before starting any Lean proof or derivation
 
+Native authority for this project is the exact C19Core revision in `lakefile.toml`. Use only C19Core for the active Ψ–χ action, fields, force, stencil, and synchronous update. LeanDirac is a downstream source of derived free-sector readouts; its retained `NativeAction` is a scoped comparison, not the active native law. Check that the effective Lake C19Core checkout and the LeanDirac dependency resolve to the same declared revision before using a theorem. Keep comparisons explicit and never convert a free-sector result into an occupied or nonlinear claim by name alone.
+
 Before submitting any C19 derivation's LeanPool port, run C19Workspace's
 `python -X utf8 leanpool_precheck.py --pool <LeanPool checkout> --project <LeanPool module>`
 against the exact proposed PR branch. It checks the project build, the card's
