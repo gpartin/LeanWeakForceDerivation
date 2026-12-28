@@ -80,4 +80,6 @@ The first corrective action now passes: `full_native_step_hasDerivAt` and `occup
 
 **Corrective action:** Use the exact planar force formulas and both committed occupied-wave layers to derive the coupled tangent block, solve its invariant-mode condition without fitting, then test its dispersion and parity map against the closed second Ψ channel. Weak-force promotion remains open.
 
+**Refinement:** `OccupiedRadialCoupling.lean` now proves that the complete occupied-carrier χ tangent is nonzero on the exact freely evolving wave: the native C19 area correction cancels because the two traveling carrier phases have constant product, leaving `−2c`. This rules out a fixed-χ radial extension of the free readout on that wave. It does not rule out a jointly dressed invariant graph. The corrective action above remains the next falsifiable gate.
+
 The C19Workspace `before` inventory currently stops on several unrelated unregistered local checkouts. That is a discovery coverage issue; this review cannot claim there is no prior weak result elsewhere. The exact pinned C19Core action and nearby registered Dirac/Gauge/Higgs projects were inspected directly.

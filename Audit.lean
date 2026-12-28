@@ -115,3 +115,6 @@ import LeanWeakForceDerivation
 #print axioms LeanWeakForce.transverse_force_chi_zero
 #print axioms LeanWeakForce.transverse_force_invariant
 #print axioms LeanWeakForce.occupied_wave_transverse_force_invariant
+#print axioms LeanWeakForce.radial_full_chi_source
+#print axioms LeanWeakForce.occupied_axis_product_constant
+#print axioms LeanWeakForce.occupied_wave_radial_chi_source_ne_zero
