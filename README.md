@@ -34,6 +34,8 @@ The project also imports the registered LeanDiracDerivation pin. `ChiralInversio
 
 `OccupiedDressedTangent.lean` derives **both** exact coupled first-order force equations for an arbitrary Ψ–χ disturbance, including every local, χ-spring, and reciprocal C19 term, and specializes them to the same exact occupied wave. This provides the native operator for seeking a localized dressed mode. The repository does not yet contain a nonzero decaying/repeating solution of that operator or a four-component occupied Dirac readout, so it does not establish a stable electron or weak interaction.
 
+`OccupiedExteriorBalance.lean` derives the exact next-layer condition at a site outside a proposed dressed core on that same freely evolving occupied wave. The regulator can remain unperturbed there only if its C19 spring and the reciprocal Ψ–χ area response cancel. This is an if-and-only-if condition for one linearized update at that site, not construction of a decaying or repeating electron.
+
 The next required gate is an occupied native-to-Dirac phase-space readout of matched left/right disturbances on one freely evolving background. A claim of weak-force emergence would additionally require a charged-current interaction, particle/flavor assignments, conservation laws, and a measured low-energy coupling. None is established here. See `PLAN.md`.
 
 Build with `lake build`. The root module is `LeanWeakForceDerivation`.
