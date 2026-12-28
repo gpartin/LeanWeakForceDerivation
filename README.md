@@ -26,6 +26,8 @@ The project also imports the registered LeanDiracDerivation pin. `ChiralInversio
 
 `OccupiedRadialCoupling.lean` checks the contrasting occupied matter direction against the **complete** force tangent. The exact reciprocal χ derivative is `−2|a|²c + 2 conj(a)L₁₉(ca)/361`. On the same freely running occupied traveling wave, its opposite carrier phases make `ca` spatially constant, so the C19 correction vanishes. With the admitted matter and regulator phase rates the derivative is exactly `−2c ≠ 0`. Thus an occupied-carrier perturbation cannot retain χ fixed at first order, while the previously empty matter component can. This is a constraint on a future dressed readout, not a chiral coupling or weak-force result.
 
+`OccupiedDressedSector.lean` proves an exact closure result for the occupied Ψ component and live χ: if both committed layers have that two-field form, the native C19 force and synchronous update keep it for every finite number of updates. Arbitrary spatial profiles are allowed. This proves the fields do not leak into the other native polarizations. It does **not** show that a localized profile retains its shape or position: the exact scalar equations include C19 neighbor terms and require a separately solved repeating or decaying profile for that claim.
+
 The next required gate is an occupied native-to-Dirac phase-space readout of matched left/right disturbances on one freely evolving background. A claim of weak-force emergence would additionally require a charged-current interaction, particle/flavor assignments, conservation laws, and a measured low-energy coupling. None is established here. See `PLAN.md`.
 
 Build with `lake build`. The root module is `LeanWeakForceDerivation`.
