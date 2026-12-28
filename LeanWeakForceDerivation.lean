@@ -16,3 +16,5 @@ import LeanWeakForceDerivation.OccupiedChannelBlocks
 import LeanWeakForceDerivation.OccupiedRadialCoupling
 import LeanWeakForceDerivation.OccupiedDressedSector
 import LeanWeakForceDerivation.FrozenSurroundings
+import LeanWeakForceDerivation.OccupiedPacketTangent
+import LeanWeakForceDerivation.OccupiedDressedTangent

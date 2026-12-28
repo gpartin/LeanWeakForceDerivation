@@ -127,3 +127,11 @@ import LeanWeakForceDerivation
 #print axioms LeanWeakForce.occupied_rotating_exterior_chi_density
 #print axioms LeanWeakForce.occupied_frozen_exterior_chi_force
 #print axioms LeanWeakForce.occupied_frozen_exterior_next_chi
+#print axioms LeanWeakForce.carrier_full_chi_source
+#print axioms LeanWeakForce.occupied_wave_packet_chi_source
+#print axioms LeanWeakForce.occupied_wave_packet_next_chi
+#print axioms LeanWeakForce.occupied_wave_packet_next_exterior_chi_ne_zero
+#print axioms LeanWeakForce.occupied_dressed_matter_force
+#print axioms LeanWeakForce.occupied_dressed_chi_force
+#print axioms LeanWeakForce.occupied_wave_dressed_matter_force
+#print axioms LeanWeakForce.occupied_wave_dressed_chi_force

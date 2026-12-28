@@ -30,6 +30,10 @@ The project also imports the registered LeanDiracDerivation pin. `ChiralInversio
 
 `FrozenSurroundings.lean` tests holding an occupied exterior at the static complex value χ=19. It proves that even with Ψ density one everywhere and no core, the native χ force is `−19`; two identical committed layers at χ=19 yield χ=`19−1/19` at the next step (`h=1/19`). The same force and next-step result hold at any site whose entire C19 neighborhood has those exterior values, regardless of a core elsewhere. Holding those sites fixed would therefore add an external force. The existing freely evolving occupied reference instead keeps **|χ|=19** while χ changes complex direction; this module proves that constant magnitude but does not claim electron localization.
 
+`OccupiedPacketTangent.lean` applies the Dirac derivation's first-variation method to an arbitrary spatial Ψ packet on the exact freely evolving occupied wave. Lean derives its local and C19 reciprocal χ source and the next tangent layer. If the packet is zero at a site but its weighted C19 gradient there is nonzero, the next layer develops χ at that site. This is conditional on a nonzero gradient; no point-packet instance or localization no-go is claimed.
+
+`OccupiedDressedTangent.lean` derives **both** exact coupled first-order force equations for an arbitrary Ψ–χ disturbance, including every local, χ-spring, and reciprocal C19 term, and specializes them to the same exact occupied wave. This provides the native operator for seeking a localized dressed mode. The repository does not yet contain a nonzero decaying/repeating solution of that operator or a four-component occupied Dirac readout, so it does not establish a stable electron or weak interaction.
+
 The next required gate is an occupied native-to-Dirac phase-space readout of matched left/right disturbances on one freely evolving background. A claim of weak-force emergence would additionally require a charged-current interaction, particle/flavor assignments, conservation laws, and a measured low-energy coupling. None is established here. See `PLAN.md`.
 
 Build with `lake build`. The root module is `LeanWeakForceDerivation`.

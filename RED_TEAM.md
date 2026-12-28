@@ -98,4 +98,18 @@ The first corrective action now passes: `full_native_step_hasDerivAt` and `occup
 
 **Corrective action:** Use the exact freely evolving occupied reference, whose χ has constant magnitude 19 but rotates, and solve the coupled decaying Ψ–χ excess profile against that reference. Check profile recurrence and localization under unrestricted native updates before deriving a four-component chiral readout. The electron and weak-force gates remain open.
 
+## Occupied localized-mode RCA
+
+**Issue:** The Dirac-style first variation has not produced a localized repeating Ψ–χ electron mode on the occupied reference.
+
+**Why it matters:** An invariant field sector and a derived tangent operator do not establish that a spatial packet stays together or supports a physical four-component electron readout.
+
+**Symptoms:** `OccupiedPacketTangent.lean` shows that a Ψ packet with zero value at a site still sources χ there when its C19 area gradient is nonzero. `OccupiedDressedTangent.lean` supplies both exact coupled equations on the live occupied wave, but no nonzero decaying solution of their update has been constructed.
+
+**Expected symptoms:** A nonzero Ψ–χ profile with a decaying tail would satisfy the coupled native tangent recurrence on the same freely evolving reference, remain spatially localized, and admit a common four-component phase-space readout.
+
+**Root cause:** The occupied carrier has a first-order reciprocal χ source absent from the zero-Ψ Dirac tangent. Its C19 area term transmits a sharp matter disturbance into χ beyond the matter support. The prior free-vacuum eigenmodes do not solve this occupied coupled spatial operator.
+
+**Corrective action:** Solve the exact two-field spatial mode problem from `occupied_wave_dressed_matter_force` and `occupied_wave_dressed_chi_force`, including a noncompact decaying tail and both time layers. Verify localization and readout under the unrestricted update before testing any left/right weak interaction. Preserve the native action and the failed sharp-cutoff control.
+
 The C19Workspace `before` inventory currently stops on several unrelated unregistered local checkouts. That is a discovery coverage issue; this review cannot claim there is no prior weak result elsewhere. The exact pinned C19Core action and nearby registered Dirac/Gauge/Higgs projects were inspected directly.
