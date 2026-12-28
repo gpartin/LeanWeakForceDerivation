@@ -15,3 +15,4 @@ import LeanWeakForceDerivation.OccupiedChiralDiagnostic
 import LeanWeakForceDerivation.OccupiedChannelBlocks
 import LeanWeakForceDerivation.OccupiedRadialCoupling
 import LeanWeakForceDerivation.OccupiedDressedSector
+import LeanWeakForceDerivation.FrozenSurroundings

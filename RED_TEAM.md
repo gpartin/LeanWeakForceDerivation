@@ -84,4 +84,18 @@ The first corrective action now passes: `full_native_step_hasDerivAt` and `occup
 
 **Further closure result:** `OccupiedDressedSector.lean` proves that the occupied Ψ/χ sector itself is exact and invariant at every finite native layer. This removes leakage into unused field components as the immediate obstruction. It does not prove that a localized disturbance is stationary or stable, because the derived forces contain spatial C19 terms. The next gate is to solve an actual localized/repeating coupled Ψ–χ profile and derive its four-component readout, rather than equating sector closure with a physical electron.
 
+## Frozen exterior RCA
+
+**Issue:** A static complex χ=19 shell around a Ψ-occupied electron is not a freely evolving exterior under the unchanged native action.
+
+**Why it matters:** An externally held shell could appear to confine a pattern while the unheld Ψ–χ equations do not; it cannot certify a free localized electron or an occupied chiral readout.
+
+**Symptoms:** Lean proves unit Ψ density gives χ force `−19` on a uniform χ=19 exterior. For two repeated layers and `h=1/19`, the next χ is `19−1/19`. The same result holds at a site whose whole C19 neighborhood has these exterior values even if an arbitrary core exists elsewhere.
+
+**Expected symptoms:** A native static boundary would have zero χ force and reproduce χ=19 on the next layer; alternatively a freely moving occupied exterior would preserve its own dynamic orbit while a localized excess remains confined.
+
+**Root cause:** The onsite matter load `ρΨχ` remains nonzero, while the restoring-well and neighbor differences vanish at a uniform χ=19 exterior. A forced χ=19 value supplies the absent counterforce externally.
+
+**Corrective action:** Use the exact freely evolving occupied reference, whose χ has constant magnitude 19 but rotates, and solve the coupled decaying Ψ–χ excess profile against that reference. Check profile recurrence and localization under unrestricted native updates before deriving a four-component chiral readout. The electron and weak-force gates remain open.
+
 The C19Workspace `before` inventory currently stops on several unrelated unregistered local checkouts. That is a discovery coverage issue; this review cannot claim there is no prior weak result elsewhere. The exact pinned C19Core action and nearby registered Dirac/Gauge/Higgs projects were inspected directly.

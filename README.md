@@ -28,6 +28,8 @@ The project also imports the registered LeanDiracDerivation pin. `ChiralInversio
 
 `OccupiedDressedSector.lean` proves an exact closure result for the occupied Ψ component and live χ: if both committed layers have that two-field form, the native C19 force and synchronous update keep it for every finite number of updates. Arbitrary spatial profiles are allowed. This proves the fields do not leak into the other native polarizations. It does **not** show that a localized profile retains its shape or position: the exact scalar equations include C19 neighbor terms and require a separately solved repeating or decaying profile for that claim.
 
+`FrozenSurroundings.lean` tests holding an occupied exterior at the static complex value χ=19. It proves that even with Ψ density one everywhere and no core, the native χ force is `−19`; two identical committed layers at χ=19 yield χ=`19−1/19` at the next step (`h=1/19`). The same force and next-step result hold at any site whose entire C19 neighborhood has those exterior values, regardless of a core elsewhere. Holding those sites fixed would therefore add an external force. The existing freely evolving occupied reference instead keeps **|χ|=19** while χ changes complex direction; this module proves that constant magnitude but does not claim electron localization.
+
 The next required gate is an occupied native-to-Dirac phase-space readout of matched left/right disturbances on one freely evolving background. A claim of weak-force emergence would additionally require a charged-current interaction, particle/flavor assignments, conservation laws, and a measured low-energy coupling. None is established here. See `PLAN.md`.
 
 Build with `lake build`. The root module is `LeanWeakForceDerivation`.

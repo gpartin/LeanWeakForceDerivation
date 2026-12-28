@@ -122,3 +122,8 @@ import LeanWeakForceDerivation
 #print axioms LeanWeakForce.occupied_axis_step_shape
 #print axioms LeanWeakForce.occupied_axis_step_closed
 #print axioms LeanWeakForce.occupied_axis_all_layers
+#print axioms LeanWeakForce.occupied_frozen_candidate_density
+#print axioms LeanWeakForce.occupied_frozen_candidate_cannot_stay_fixed
+#print axioms LeanWeakForce.occupied_rotating_exterior_chi_density
+#print axioms LeanWeakForce.occupied_frozen_exterior_chi_force
+#print axioms LeanWeakForce.occupied_frozen_exterior_next_chi
