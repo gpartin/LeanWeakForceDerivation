@@ -44,6 +44,8 @@ The project also imports the registered LeanDiracDerivation pin. `ChiralInversio
 
 `OccupiedTiltedMixing.lean` finds the complementary native mechanism: for Ψ=(a,0,0) and χ=(c,d,0), the previously empty second Ψ component receives the exact C19 force `−conj(c_i) L₁₉(d a)_i / 361`. Lean carries it through one full synchronous update and proves a nonzero periodic C19 witness. This is channel creation from the unchanged action, with χ live. It is not yet a chiral charged current: the tilted configuration has no proved occupied four-component Dirac readout, stable history, mediator, or measured coupling.
 
+`OccupiedSpinBridge.lean` connects explicit native C³ matter positions and velocities to the pinned free Dirac readout: the two transverse wave patterns have opposite spin eigenvalues, −½ and +½. It also checks that pure left- and right-chiral free probes can have the **same** spin direction. The tilted channel-creation witness has matter aligned partly along χ, outside the transverse free-spin assumptions. Thus its second Ψ index has not been identified as an occupied spin or chirality state.
+
 The next required gate is an occupied native-to-Dirac phase-space readout and action-derived channel mixing of matched left/right disturbances on one freely evolving background. A claim of weak-force emergence would additionally require particle/flavor assignments, conservation laws, and a measured low-energy coupling. None is established here. See `PLAN.md`.
 
 Build with `lake build`. The root module is `LeanWeakForceDerivation`.
