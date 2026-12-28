@@ -38,6 +38,8 @@ The project also imports the registered LeanDiracDerivation pin. `ChiralInversio
 
 `CheckerboardSpectrum.lean` tests alternating patterns against the unchanged C19 stencil. Lean proves transport values 48 for alternating all three axes and 64 for alternating two axes, with carrier-shifted branches `56 ∓ 8 cos θ`. These are exact spatial-symbol comparisons. They do not establish a stable occupied Ψ–χ checkerboard or a localized electron.
 
+`OccupiedCheckerboardBlocks.lean` carries those patterns into the exact freely evolving Ψ-occupied reference. Lean proves that genuine periodic Fourier characters are eigenfields of the pinned C19 force, that the occupied χ carrier shifts their momentum, and that the two alternating branches have χ-sideband symbols `56 + 8 cos θ` and `56 − 8 cos θ`. It derives both reciprocal Ψ and χ first-order force blocks, including onsite density terms, the radial well, the χ spring, and the wedge-area coupling. These are **force blocks**, not a full time-evolution stability theorem: they do not yet control all coupled polarizations and conjugate sidebands, the centered two-layer transfer, or growth over repeated updates. Neither checkerboard is yet admitted as a stable background.
+
 The next required gate is an occupied native-to-Dirac phase-space readout of matched left/right disturbances on one freely evolving background. A claim of weak-force emergence would additionally require a charged-current interaction, particle/flavor assignments, conservation laws, and a measured low-energy coupling. None is established here. See `PLAN.md`.
 
 Build with `lake build`. The root module is `LeanWeakForceDerivation`.

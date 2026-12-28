@@ -20,3 +20,4 @@ import LeanWeakForceDerivation.OccupiedPacketTangent
 import LeanWeakForceDerivation.OccupiedDressedTangent
 import LeanWeakForceDerivation.OccupiedExteriorBalance
 import LeanWeakForceDerivation.CheckerboardSpectrum
+import LeanWeakForceDerivation.OccupiedCheckerboardBlocks
