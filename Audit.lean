@@ -135,3 +135,13 @@ import LeanWeakForceDerivation
 #print axioms LeanWeakForce.occupied_dressed_chi_force
 #print axioms LeanWeakForce.occupied_wave_dressed_matter_force
 #print axioms LeanWeakForce.occupied_wave_dressed_chi_force
+#check LeanWeakForce.freely_tilted_occupied_exact
+#check LeanWeakForce.freely_tilted_occupied_alt_exact
+#check LeanWeakForce.occupied_frame_inverse
+#check LeanWeakForce.occupied_orbit_candidate_spin
+#check LeanWeakForce.occupied_fixed_density_force_difference
+#print axioms LeanWeakForce.freely_tilted_occupied_exact
+#print axioms LeanWeakForce.freely_tilted_occupied_alt_exact
+#print axioms LeanWeakForce.occupied_frame_inverse
+#print axioms LeanWeakForce.occupied_orbit_candidate_spin
+#print axioms LeanWeakForce.occupied_fixed_density_force_difference
