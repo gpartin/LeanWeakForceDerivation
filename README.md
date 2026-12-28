@@ -36,6 +36,8 @@ The project also imports the registered LeanDiracDerivation pin. `ChiralInversio
 
 `OccupiedExteriorBalance.lean` derives the exact next-layer condition at a site outside a proposed dressed core on that same freely evolving occupied wave. The regulator can remain unperturbed there only if its C19 spring and the reciprocal Ψ–χ area response cancel. This is an if-and-only-if condition for one linearized update at that site, not construction of a decaying or repeating electron.
 
+`CheckerboardSpectrum.lean` tests alternating patterns against the unchanged C19 stencil. Lean proves transport values 48 for alternating all three axes and 64 for alternating two axes, with carrier-shifted branches `56 ∓ 8 cos θ`. These are exact spatial-symbol comparisons. They do not establish a stable occupied Ψ–χ checkerboard or a localized electron.
+
 The next required gate is an occupied native-to-Dirac phase-space readout of matched left/right disturbances on one freely evolving background. A claim of weak-force emergence would additionally require a charged-current interaction, particle/flavor assignments, conservation laws, and a measured low-energy coupling. None is established here. See `PLAN.md`.
 
 Build with `lake build`. The root module is `LeanWeakForceDerivation`.
