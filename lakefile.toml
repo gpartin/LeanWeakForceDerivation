@@ -7,9 +7,9 @@ name = "LeanWeakForceDerivation"
 [[require]]
 name = "C19Core"
 git = "https://github.com/gpartin/C19Core.git"
-rev = "c4cc12f3c6b4e99cc7c6a2ce7bc9d0134d7729b7"
+rev = "0604380407f4bf6806e378802ae226bcc0826383"
 
 [[require]]
 name = "LeanDiracDerivation"
 git = "https://github.com/gpartin/LeanDiracDerivation.git"
-rev = "76cd3496654f598c2e90181df35bd749c8364624"
+rev = "2f6c5c4ba171ca7acf96c89e79a9ff3a8f90a2d2"
